@@ -12,8 +12,11 @@ The design has borrowed ideas from Intel’s 8080 databook and the Altair 8800, 
 Features:
 
 * Single board 8080 computer with RAM, ROM, UART, CPU, clock, and power management.
+* Configurable with jumpers for 2K or 8K RAM/ROM
 * Two serial ports, one RS232 and the other for a TTL serial module
 * Double sided PCB 100x160mm to keep cost down
-* Voltage converter module to keep the input voltage to 12V
-* Extendable via bus interface
+* Voltage converter to generate +12V from single 5V
+* MAX232 used to generate -5V for the 8080 CPU
+* Bus interface to enable expansion
 * 3.072MHz CPU clock
+* Original open source 2K TinyBASIC 2.0 from 1976
